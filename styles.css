@@ -1,0 +1,74 @@
+body {
+    background-color:rgb(45, 45, 43);
+    margin: 0;
+}
+
+h1, h2, p, a {
+    color: white;
+    text-decoration: none;
+    margin: 4%;
+}
+
+h1 {
+    font-size: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+}
+
+#head {
+    display: flex;
+}
+
+header {
+    background-image: image-set(url("bilder/header.webp") type("image/webp"), url("bilder/header.png") type("image/png"));
+    background-size:cover;
+    
+}
+#seriebox {
+    display:flex;
+    justify-content: center;
+
+}
+
+#bildserie {
+    border: 1px, solid, white;
+    
+
+}
+
+#indexbox {
+    text-align: center;
+}
+
+#indexserie {
+    width: 80%;
+    border-radius: 2%;
+    object-fit: cover;
+}
+
+a:hover {
+    color:rgb(119, 119, 119);
+}
+
+#portrait {
+    width:300px;
+}
+
+@media (min-width: 600px) {
+        #bildserie {
+        width: 35%;
+        }
+        h1{
+            font-size: 2em;
+        }
+        #portrait {
+            width:400px;
+        }
+        #indexserie {
+            width: 50%;
+        }
+
+}

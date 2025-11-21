@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="sv">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Grafisk teknik för webb - Labb 1.2</title>
+    <meta name="description" content="Labb 1.2">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div id="head">
+            <img src="bilder/logo.svg" width="150">
+            <h1>Grafisk teknik för webb — Labb 1.2</h1>
+        </div>
+        <nav>
+            <a href="index.html">Hem</a>
+            <a href="bildredigering.html">Bildredigering</a>
+            <a href="ommig.html">Om mig</a>
+        </nav>
+    </header>
+
+    <main>
+        <div id="indexbox">
+        <h2>Uppgiftsbeskrivning</h2>
+        <p>Uppgiften var uppdelad i två delar. I den teoretiska delen fick vi lära oss om bildhanteringen i teorin. Vad vitbalans är, 
+            exponering, olika former av komprimering med mer. I den andra delen skapade jag denna sida som visar hur jag använde många av
+            bildhanteringarna i praktiken. En av mina redigerade bilder var betydligt svårare att få till bra än de andra men jag är ändå nöjd med resultatet.</p>
+        <picture id="indexserie">
+            <source media="(min-width:0px)" width="50%" height="auto" srcset="bilder/bildserie004.webp">
+            <img src="bilder/bildserie004.png">
+        </picture>
+
+        <picture id="indexserie">
+            <source media="(min-width:0px)" width="50%" height="auto" srcset="bilder/bildserie013.webp">
+            <img src="bilder/bildserie013.png" >
+        </picture>
+
+        <picture id="indexserie">
+            <source media="(min-width:0px)" width="50%" height="auto" srcset="bilder/bildserie001.webp">
+            <img src="bilder/bildserie001.png" >
+        </picture>
+        </div>
+    
+
+    </main>
+
+    <footer>
+        <p style="text-align: right;">Alfons Eriksson Sveiven 2025-11-10 DT200G</p>
+    </footer>
+
+</body>
+</html>
